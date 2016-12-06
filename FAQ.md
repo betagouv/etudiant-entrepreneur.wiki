@@ -12,5 +12,6 @@ Par exemple : etudiant-entrepreneur.beta.gouv.fr/application/583fec5335b4350012e
 L'utilisateur indique dès la première page de sa candidature s'il est étudiant ou diplômé.
 En fonction de sa réponse, le mode de sélection de son PEPITE est différent.
 * S'il est étudiant, afin de faciliter au maximum l'expérience utilisateur on lui demande de renseigner l'acteur de l'enseignement supérieur le plus proche de lui : l'établissement (et non sa COMUE ou son rectorat...)
+
 C'est pourquoi nous consolidons une table des établissements rattachés à chaque PEPITE. **A ce titre, n'hésitez pas à nous informer par mail quand un nouvel établissement est rattaché à votre PEPITE** 
 * S'il est diplômé, le choix du PEPITE se fait en fonction de la région (et en libre choix parmi les PEPITE d'Ile-de-France). 
