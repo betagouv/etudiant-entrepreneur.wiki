@@ -15,3 +15,9 @@ En fonction de sa réponse, le mode de sélection de son PEPITE est différent.
 
 C'est pourquoi nous consolidons une table des établissements rattachés à chaque PEPITE. **A ce titre, n'hésitez pas à nous informer par mail quand un nouvel établissement est rattaché à votre PEPITE** 
 * S'il est diplômé, le choix du PEPITE se fait en fonction de la région (et en libre choix parmi les PEPITE d'Ile-de-France). 
+
+# Calendrier des candidatures
+Les candidatures sont ouvertes en continu, tout au long de l'année sur le service en ligne.
+En fonction du calendrier de vos comités d'engagement, vous pourrez choisi une date butoir de candidatures pour chaque comité d'engagement. Et reporter les candidatures reçues après cette date au prochain comité (en informant le candidat ;))
+
+L'objectif a terme est d'afficher le calendrier des comités d'engagement par PEPITE directement lors du choix du PEPITE par le candidature.  
