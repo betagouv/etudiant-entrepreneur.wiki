@@ -6,7 +6,8 @@ En tant que PEPITE vous avez reçu des dossiers de candidatures au statut Étudi
 
 * Pour imprimer un dossier de candidature, ajouter **/print** à la fin de l'url reçue. Et utiliser la fonction impression de votre navigateur (Ctrl+P).
 > Par exemple : etudiant-entrepreneur.beta.gouv.fr/application/583fec5335b4350012ecdb2f**/print**
-> _Vous pouvez aussi télécharger la candidature en sélectionnant l'option "print to PDF" dans la fenêtre de sélection de votre imprimante._
+
+_Vous pouvez aussi télécharger la candidature en sélectionnant l'option "print to PDF" dans la fenêtre de sélection de votre imprimante._
 
 * Pour demander un fichier consolidé des dossiers de candidatures qui vous ont été adressé, au format csv ou xls, n'hésitez à nous envoyer un mail à l'adresse contact@etudiant-entrepreneur.beta.gouv.fr
 
