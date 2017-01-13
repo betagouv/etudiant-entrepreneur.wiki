@@ -9,6 +9,8 @@ En tant que PEPITE vous avez reçu des dossiers de candidatures au statut Étudi
 
 _Vous pouvez aussi télécharger la candidature en sélectionnant l'option "print to PDF" dans la fenêtre de sélection de votre imprimante._
 
+* Pour modifier une candidature ou la transférer à un autre PEPITE, il suffit vous rendre sur la candidature en question à partir du lien reçu par mail, de faire vos modifications et de les sauvegarder. 
+
 * Pour demander un fichier consolidé des dossiers de candidatures qui vous ont été adressé, au format csv ou xls, n'hésitez à nous envoyer un mail à l'adresse contact@etudiant-entrepreneur.beta.gouv.fr
 
 # Contenu des candidatures
@@ -22,6 +24,6 @@ C'est pourquoi nous consolidons une table des établissements rattachés à chaq
 
 # Calendrier des candidatures
 Les candidatures sont ouvertes en continu, tout au long de l'année sur le service en ligne.
-En fonction du calendrier de vos comités d'engagement, vous pourrez choisi une date butoir de candidatures pour chaque comité d'engagement. Et reporter les candidatures reçues après cette date au prochain comité (en informant le candidat ;))
+En fonction des dates de vos comités d'engagement, vous pourrez choisi une date butoir de candidatures pour chaque comité d'engagement. Et reporter les candidatures reçues après cette date au prochain comité (en informant le candidat ;))
 
 L'objectif a terme est d'afficher le calendrier des comités d'engagement par PEPITE directement lors du choix du PEPITE par le candidature.  
