@@ -9,7 +9,7 @@ En tant que PEPITE vous avez reçu des dossiers de candidatures au statut Étudi
 
 _Vous pouvez aussi télécharger la candidature en sélectionnant l'option "print to PDF" dans la fenêtre de sélection de votre imprimante._
 
-* Pour modifier une candidature ou la transférer à un autre PEPITE, aller sur la candidature en question à partir du lien reçu par mail, de faire vos modifications et de les sauvegarder. 
+* Pour modifier une candidature ou la transférer à un autre PEPITE, aller sur la candidature en question à partir du lien reçu par mail, faites les modifications en questions et sauvegardez-les. 
 
 * Pour demander un fichier consolidé des dossiers de candidatures qui vous ont été adressé, au format csv ou xls, n'hésitez à nous envoyer un mail à l'adresse contact@etudiant-entrepreneur.beta.gouv.fr
 
