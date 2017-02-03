@@ -8,7 +8,7 @@ Le lien que vous recevez renvoie vers une version modifiable du dossier de l'ét
 * Pour **imprimer une candidature**, ajouter **/print** à la fin de l'url reçue. Et utiliser la fonction impression de votre navigateur (Ctrl+P).
 > Par exemple : etudiant-entrepreneur.beta.gouv.fr/application/583fec5335b4350012ecdb2f**/print**
 
-_Vous pouvez aussi télécharger la candidature en sélectionnant l'option "print to PDF" dans la fenêtre de sélection de votre imprimante._
+```Vous pouvez aussi télécharger la candidature en sélectionnant l'option "print to PDF" dans la fenêtre de sélection de votre imprimante._```
 
 * Pour **modifier une candidature ou la transférer** à un autre PEPITE, aller sur la candidature en question à partir du lien reçu par mail, faites les modifications en questions et sauvegardez-les. 
 
