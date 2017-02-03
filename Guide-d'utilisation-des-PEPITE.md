@@ -1,18 +1,20 @@
 # Traitement des candidatures
 
 * Vous recevez les dossiers de candidature via un **lien unique** envoyé par mail. 
- _ Pour modifier l'adresse à laquelle vous recevez les candidature écrivez-nous à l'adresse contact@etudiant-entrepreneur.beta.gouv.fr_
+
+>Pour modifier l'adresse à laquelle vous recevez les candidature écrivez-nous à l'adresse contact@etudiant-entrepreneur.beta.gouv.fr
 
 Le lien que vous recevez renvoie vers une version modifiable du dossier de l'étudiant. Dans une logique de confiance, nous vous prions de ne pas amender ce qu'ont saisi les candidats :)
 
 * Pour **imprimer une candidature**, ajouter **/print** à la fin de l'url reçue. Et utiliser la fonction impression de votre navigateur (Ctrl+P).
+
 > Par exemple : etudiant-entrepreneur.beta.gouv.fr/application/583fec5335b4350012ecdb2f**/print**
 
-```Vous pouvez aussi télécharger la candidature en sélectionnant l'option "print to PDF" dans la fenêtre de sélection de votre imprimante._```
+>Vous pouvez aussi télécharger la candidature en sélectionnant l'option "print to PDF" dans la fenêtre de sélection de votre imprimante.
 
 * Pour **modifier une candidature ou la transférer** à un autre PEPITE, aller sur la candidature en question à partir du lien reçu par mail, faites les modifications en questions et sauvegardez-les. 
 
-_En cas de transfert de candidature, n'hésitez pas à contacter directement le PEPITE vers qui vous renvoyez la candidature, surtout si l'étudiant est déjà passé en comité d'engagement chez vous._  
+> En cas de transfert de candidature, n'hésitez pas à contacter directement le PEPITE vers qui vous renvoyez la candidature, surtout si l'étudiant est déjà passé en comité d'engagement chez vous. 
 
 * Pour demander un **fichier consolidé** des dossiers de candidatures qui vous ont été adressé, au format csv ou xls, n'hésitez à nous envoyer un mail à l'adresse contact@etudiant-entrepreneur.beta.gouv.fr
 
