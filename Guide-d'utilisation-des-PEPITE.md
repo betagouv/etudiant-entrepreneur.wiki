@@ -22,7 +22,8 @@ Le lien que vous recevez renvoie vers une version modifiable du dossier de l'ét
 - ouvrez le ficher csv dans Excel, 
 - sélectionnez la première colonne,
 - convertissez le format des données (on vous recommande de choisir un fichier délimité, séparer les données par tabulation et choisir un format standard).
-Vous avez votre Excel !  
+
+Et hop vous avez votre Excel !  
 
 * Pour un candidat étudiant, le **choix du PEPITE** se fait à partir de son établissement. Nous consolidons une table des établissements rattachés à chaque PEPITE. **A ce titre, n'hésitez pas à nous informer par mail quand un nouvel établissement est rattaché à votre PEPITE** 
 
