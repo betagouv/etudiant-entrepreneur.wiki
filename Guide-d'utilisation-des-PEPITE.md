@@ -16,7 +16,13 @@ Le lien que vous recevez renvoie vers une version modifiable du dossier de l'ét
 
 > En cas de transfert de candidature, n'hésitez pas à contacter directement le PEPITE vers qui vous renvoyez la candidature, surtout si l'étudiant est déjà passé en comité d'engagement chez vous. 
 
-* Pour demander un **fichier consolidé** des dossiers de candidatures qui vous ont été adressé, au format csv ou xls, n'hésitez à nous envoyer un mail à l'adresse contact@etudiant-entrepreneur.beta.gouv.fr
+* Pour demander un **fichier consolidé** des dossiers de candidatures qui vous ont été adressé au format csv, cliquez sur le bouton 'Extraire' en haut de la liste de vos candidatures.
+
+> Pour convertir votre csv en xls : 
+- ouvrez le ficher csv dans Excel, 
+- sélectionnez la première colonne,
+- convertissez le format des données (on vous recommande de choisir un fichier délimité, séparer les données par tabulation et choisir un format standard).
+Vous avez votre Excel !  
 
 * Pour un candidat étudiant, le **choix du PEPITE** se fait à partir de son établissement. Nous consolidons une table des établissements rattachés à chaque PEPITE. **A ce titre, n'hésitez pas à nous informer par mail quand un nouvel établissement est rattaché à votre PEPITE** 
 
