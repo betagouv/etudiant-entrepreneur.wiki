@@ -14,19 +14,21 @@ Pour **imprimer une candidature**, ajouter **/print** à la fin de l'url reçue.
 >Vous pouvez aussi télécharger la candidature en sélectionnant l'option "print to PDF" dans la fenêtre de sélection de votre imprimante.
 
 ## Transfert et Modification
-Pour **modifier une candidature ou la transférer** à un autre PEPITE, aller sur la candidature en question à partir du lien reçu par mail, faites les modifications en questions et sauvegardez-les. 
+Pour **modifier une candidature ou la transférer** à un autre PEPITE, aller sur la candidature en question à partir du lien reçu par mail, faites les modifications en question et sauvegardez-les. 
 
 > En cas de transfert de candidature, n'hésitez pas à contacter directement le PEPITE vers qui vous renvoyez la candidature, surtout si l'étudiant est déjà passé en comité d'engagement chez vous. 
 
 ## Extraction
-Pour demander un **fichier consolidé** des dossiers de candidatures qui vous ont été adressé au format csv, cliquez sur le bouton 'Extraire' en haut de la liste de vos candidatures.
+Pour demander un **fichier consolidé** des dossiers de candidatures qui vous ont été adressés au format csv, cliquez sur le bouton 'Extraire' en haut de la liste de vos candidatures.
 
 > Pour convertir votre csv en xls : 
 - ouvrez le ficher csv dans Excel, 
 - sélectionnez la première colonne,
-- convertissez le format des données (on vous recommande de choisir un fichier délimité, séparer les données par tabulation et choisir un format standard).
+- dans l'onget **Données (Data)**, sélectionner **Convertir (Text to column)**
+- dans la fenêtre qui s'ouvrira, sélectionnez **Délimité (Delimited)**
+- cliquez sur **Terminer (Finish)** les fenêtres suivantes n'ont pas besoin d'être modifiées
 
-Et hop vous avez votre Excel !  
+Et hop vous avez vos candidatures organisées par colonne, à vous de définir les colonnes qui vous semblent pertinentes !  
 
 ## Choix du PEPITE
 Pour un candidat étudiant, le **choix du PEPITE** se fait à partir de son établissement. Nous consolidons une table des établissements rattachés à chaque PEPITE. **A ce titre, n'hésitez pas à nous informer par mail quand un nouvel établissement est rattaché à votre PEPITE** 
