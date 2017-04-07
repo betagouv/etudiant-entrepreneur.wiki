@@ -37,3 +37,8 @@ S'il est diplômé, le choix du PEPITE se fait en fonction de la région (et en 
 
 ## Dates de candidature
 Les candidatures sont ouvertes en continu, tout au long de l'année sur le service en ligne. Pour les candidatures reçues après les dates butoirs de vos comité d'engagement merci d'informer les candidats de la date du prochain comité d'engagement prévu.
+
+## Candidatures de fin d'année
+Les candidatures reçues avant le 15/03 (date d'ouverture des candidatures pour l'année universitaire suivante) et non traitées seront toujours disponibles "en attente" dans votre espace PEPITE. Elles seront donc prises en compte comme des candidatures pour l'année universitaire suivante.
+
+En fin d'année, tous les EE pourront être invités à renouveler leur candidature. Les candidats refusés pourront être invités à renouveler leur candidature pour l'année universitaire à venir. 
