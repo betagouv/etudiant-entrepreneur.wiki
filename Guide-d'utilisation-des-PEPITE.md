@@ -35,8 +35,14 @@ Pour un candidat étudiant, le **choix du PEPITE** se fait à partir de son éta
 
 S'il est diplômé, le choix du PEPITE se fait en fonction de la région (et en libre choix parmi les PEPITE d'Ile-de-France). 
 
-## Dates de candidature
-Les candidatures sont ouvertes en continu, tout au long de l'année sur le service en ligne. Pour les candidatures reçues après les dates butoirs de vos comité d'engagement merci d'informer les candidats de la date du prochain comité d'engagement prévu.
+## Calendriers de candidature
+Les candidatures sont ouvertes en continu, tout au long de l'année sur le service en ligne. 
+
+Vous pouvez informer les candidats de la date de vos prochains comités à partir de votre back-office, en indiquant la date du comité et la date butoir de candidature correspondante. Un message personnalisable s'affichera alors au candidat ayant choisi votre PEPITE, au moment de sa candidature (cette information lui est aussi indiquée à l'envoi de son dossier et dans le mail de confirmation). 
+
+Ce message personnalisé s'affiche jusqu'à la date limite de candidature pour le prochain comité d'engagement que vous aurez enregistré. 
+
+Sans date de prochain comité d'engagement enregistrée, un message automatique informera le candidat que "Ce PEPITE n'a pas prévu son prochain comité d'engagement".
 
 ## Candidatures de fin d'année
 Les candidatures reçues avant le 15/03 (date d'ouverture des candidatures pour l'année universitaire suivante) et non traitées seront toujours disponibles "en attente" dans votre espace PEPITE. Elles seront donc prises en compte comme des candidatures pour l'année universitaire suivante.
