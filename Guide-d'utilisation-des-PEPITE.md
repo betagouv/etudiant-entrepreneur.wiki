@@ -47,6 +47,8 @@ Sans date de prochain comité d'engagement enregistrée, un message automatique 
 ## Candidatures de fin d'année
 Les candidatures reçues avant le 15/03 (date d'ouverture des candidatures pour l'année universitaire suivante) et non traitées seront toujours disponibles "en attente" dans votre espace PEPITE. Elles seront donc prises en compte comme des candidatures pour l'année universitaire suivante.
 
+> Pensez à demander aux candidats ayant envoyé leur dossier avant le 15/03 d'actualiser leur candidature avant le comité d'engagement.
+
 Pour toutes les candidatures reçues en fin d'année N et valant candidatures pour l'année N+1, qui n'auront pas été acceptées ou refusées en année N, vous verrez apparaitre la mention "N+1" dans la colonne promotion dans la liste des candidature "en attente" de votre back-office.  
 
 En fin d'année, tous les EE pourront être invités à renouveler leur candidature. Les candidats refusés pourront être invités à renouveler leur candidature pour l'année universitaire à venir. 
