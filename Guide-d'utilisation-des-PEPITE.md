@@ -52,3 +52,9 @@ Les candidatures reçues avant le 15/03 (date d'ouverture des candidatures pour 
 Pour toutes les candidatures reçues en fin d'année N et valant candidatures pour l'année N+1, qui n'auront pas été acceptées ou refusées en année N, vous verrez apparaitre la mention "N+1" dans la colonne promotion dans la liste des candidature "en attente" de votre back-office.  
 
 En fin d'année, tous les EE pourront être invités à renouveler leur candidature. Les candidats refusés pourront être invités à renouveler leur candidature pour l'année universitaire à venir. 
+
+## Renouvellement des candidatures
+
+En fin d'année, quand un étudiant veut renouveler sa candidature pour une nouvelle année universitaire, il suffit qu'il indique le lien vers sa candidature précédente. 
+
+> Si un EE vous demande où est-ce qu'il peut retrouver ce lien, il s'agit du lien qu'il a reçu à la confirmation de sa première candidature. Vous pouvez aussi le lui transmettre, il s'agit du lien vers sa candidature que vous retrouver à partir de votre espace PEPITE.  
