@@ -57,4 +57,9 @@ En fin d'année, tous les EE pourront être invités à renouveler leur candidat
 
 En fin d'année, quand un étudiant veut renouveler sa candidature pour une nouvelle année universitaire, il suffit qu'il indique le lien vers sa candidature précédente. Il n'aura plus à actualiser son dossier.
 
-> Si un EE vous demande où est-ce qu'il peut retrouver ce lien, il s'agit du lien qu'il a reçu à la confirmation de sa première candidature. Vous pouvez aussi le lui transmettre, il s'agit du lien vers sa candidature que vous retrouver à partir de votre espace PEPITE.  
+> Si un EE vous demande où est-ce qu'il peut retrouver ce lien, il s'agit du lien qu'il a reçu à la confirmation de sa première candidature. Vous pouvez aussi le lui transmettre, il s'agit du lien vers sa candidature que vous retrouver à partir de votre espace PEPITE.
+
+## Attestation de statut
+Dans la rubrique **Mes étudiant-entrepreneurs** de votre espace PEPITE, vous pouvez éditer les attestations de votre promotion actuelle et celles de vos allumnis.
+
+> Si vous identifiez une incohérence dans l'attestation éditée, vous pouvez rectifier l'information erronée dans la candidature de l'étudiant (nom, prénom ou date de naissance) et éditer à nouveau l'attestation.
